@@ -1,0 +1,18 @@
+# 1. Security (Sab se ahem!)
+.env
+
+# 2. Generated Reports (Local kachra GitHub par nahi jana chahiye)
+Portfolio_Reports/
+*.html
+*.csv
+*.json
+
+# 3. Python Caches & Virtual Environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# 4. OS Files
+.DS_Store
